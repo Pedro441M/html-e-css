@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Introdução ao CSS - Guia Completo</title>
+  <link rel="stylesheet" href="styles/css-style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Guia Completo do CSS</h1>
+    <nav>
+      <a href="index.html">HTML</a> | 
+      <a href="css.html">CSS</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>O que é CSS?</h2>
+      <p>
+        CSS, ou <strong>Cascading Style Sheets</strong> (Folhas de Estilo em Cascata), é a linguagem responsável por controlar a aparência visual de páginas web. Enquanto o HTML define a estrutura do conteúdo, o CSS determina como esse conteúdo será apresentado — cores, fontes, tamanhos, posicionamento e muito mais.
+      </p>
+      <p>
+        Criado em 1994 por <strong>Håkon Wium Lie</strong>, o CSS surgiu para resolver um problema importante: antes do CSS, o design das páginas era feito dentro do próprio HTML, o que tornava difícil a manutenção e limitava a criatividade.
+      </p>
+    </section>
+
+    <section>
+      <h2>História e Origem do CSS</h2>
+      <p>
+        O CSS foi idealizado para separar o conteúdo da apresentação visual, facilitando o trabalho dos desenvolvedores web. A ideia era permitir que um mesmo arquivo HTML pudesse ser apresentado de maneiras diferentes em vários dispositivos e navegadores, sem precisar modificar o conteúdo.
+      </p>
+      <p>
+        Desde sua criação, o CSS evoluiu muito. O lançamento do <strong>CSS3</strong> trouxe recursos poderosos como:
+      </p>
+      <ul>
+        <li>Transições e animações suaves</li>
+        <li>Layouts avançados com Flexbox e Grid</li>
+        <li>Gradientes de cor</li>
+        <li>Sombras, bordas arredondadas, e muito mais</li>
+      </ul>
+      <p>
+        Isso fez do CSS uma ferramenta essencial para criar sites modernos, responsivos e visualmente atraentes.
+      </p>
+    </section>
+
+    <section>
+      <h2>Como funciona o CSS?</h2>
+      <p>
+        O CSS funciona aplicando regras de estilo a elementos HTML, que são selecionados através de <strong>seletores</strong>. Essas regras definem propriedades visuais como cor, tamanho, espaçamento e layout.
+      </p>
+      <p>Um exemplo básico de CSS:</p>
+      <pre>
+h1 {
+  color: darkblue;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+      </pre>
+      <p>
+        Nesse código, todos os elementos <code>&lt;h1&gt;</code> da página terão a cor azul escura, usarão a fonte Arial, e o texto será centralizado.
+      </p>
+    </section>
+
+    <section>
+      <h2>Estrutura Básica do CSS</h2>
+      <p>O CSS é composto por regras que têm duas partes:</p>
+      <ol>
+        <li><strong>Seletores:</strong> indicam a qual elemento HTML a regra será aplicada.</li>
+        <li><strong>Declarações:</strong> definem as propriedades e seus valores dentro de chaves <code>{}</code>.</li>
+      </ol>
+      <p>Exemplo:</p>
+      <pre>
+p {
+  color: #333333;
+  font-size: 16px;
+}
+      </pre>
+      <p>
+        Aqui, todos os parágrafos terão texto em tom de cinza escuro e tamanho 16 pixels.
+      </p>
+    </section>
+
+    <section>
+      <h2>Formas de aplicar CSS</h2>
+      <p>Existem três formas principais de adicionar CSS a um documento HTML:</p>
+      <ul>
+        <li><strong>Inline:</strong> direto na tag HTML, usando o atributo <code>style</code>. Exemplo: <code>&lt;p style="color: red;"&gt;Texto vermelho&lt;/p&gt;</code>. Não recomendado para projetos maiores.</li>
+        <li><strong>Interno:</strong> dentro da tag <code>&lt;style&gt;</code> no <code>&lt;head&gt;</code> do HTML. Útil para páginas pequenas.</li>
+        <li><strong>Externo:</strong> arquivo CSS separado, linkado no HTML via <code>&lt;link&gt;</code>. Recomendado para manter o código organizado.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Exemplo de CSS aplicado a HTML</h2>
+      <p>Abaixo um exemplo simples de HTML com CSS externo aplicado:</p>
+      <pre>
+&lt;!-- index.html --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-BR"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+  &lt;title&gt;Exemplo CSS&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Título estilizado&lt;/h1&gt;
+  &lt;p&gt;Parágrafo com estilo aplicado.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+      </pre>
+      <p>Arquivo <code>style.css</code>:</p>
+      <pre>
+h1 {
+  color: darkgreen;
+  font-family: Verdana, sans-serif;
+  text-align: center;
+}
+
+p {
+  font-size: 18px;
+  color: #555555;
+}
+      </pre>
+    </section>
+
+    <section>
+      <h2>Layout e Responsividade</h2>
+      <p>
+        Um dos maiores avanços do CSS foi a criação de ferramentas para controlar layouts complexos e responsivos, como o <strong>Flexbox</strong> e o <strong>CSS Grid</strong>. Essas técnicas permitem criar layouts flexíveis que se adaptam a diferentes tamanhos de tela — desde celulares até grandes monitores.
+      </p>
+      <p>
+        Além disso, as <strong>media queries</strong> possibilitam alterar o estilo conforme a largura da tela do dispositivo, tornando o site acessível e funcional em qualquer aparelho.
+      </p>
+    </section>
+
+    <section>
+      <h2>Animações e Transições</h2>
+      <p>
+        O CSS também possibilita criar animações visuais e transições suaves entre estados diferentes dos elementos, aumentando a interatividade e a experiência do usuário.
+      </p>
+      <pre>
+.button {
+  background-color: #008CBA;
+  transition: background-color 0.3s ease;
+}
+.button:hover {
+  background-color: #005f75;
+}
+      </pre>
+      <p>
+        No exemplo acima, um botão muda sua cor suavemente ao passar o mouse.
+      </p>
+    </section>
+
+    <section>
+      <h2>Boas Práticas no CSS</h2>
+      <ul>
+        <li><strong>Organização:</strong> Separe o CSS em arquivos externos.</li>
+        <li><strong>Nomeclatura:</strong> Use nomes claros e consistentes para classes e ids.</li>
+        <li><strong>Comentários:</strong> Documente seu código para facilitar a manutenção.</li>
+        <li><strong>Evite !important:</strong> Use com moderação para não complicar a especificidade.</li>
+        <li><strong>Reaproveitamento:</strong> Crie classes genéricas para estilos comuns.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Ferramentas para Programar CSS</h2>
+      <p>
+        Assim como no HTML, você pode programar CSS em editores simples, como o Bloco de Notas, mas o ideal é usar editores avançados com recursos como autocompletar, realce de sintaxe, e integração com pré-processadores CSS.
+      </p>
+      <ul>
+        <li>Visual Studio Code</li>
+        <li>Sublime Text</li>
+        <li>Atom</li>
+        <li>Brackets</li>
+        <li>CodePen (online)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Resumo</h2>
+      <p>
+        O CSS é uma peça fundamental na criação de páginas web modernas, tornando possível transformar um conteúdo estruturado em algo visualmente atraente, funcional e adaptável a diferentes dispositivos. Aprender CSS é essencial para qualquer pessoa que queira criar sites profissionais e impactantes.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Site Educativo | Guia Completo de CSS</p>
+  </footer>
+
+</body>
+</html>
